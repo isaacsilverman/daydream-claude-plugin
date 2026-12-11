@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "daydream": {
+      "type": "http",
+      "url": "https://api.daydream.co/api/v1/mcp/server",
+      "headers": {
+        "X-Daydream-MCP-Profile": "compact"
+      }
+    }
+  }
+}

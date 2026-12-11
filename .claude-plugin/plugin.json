@@ -1,0 +1,15 @@
+{
+  "name": "daydream",
+  "version": "1.0.0",
+  "description": "Official Daydream Compliance plugin for Claude Code: compact MCP server config and Bridge-Pattern compliance skills for SOC 2 monitors, vendor qualification, questionnaires, PBC evidence, and policy drift.",
+  "author": {
+    "name": "Daydream",
+    "url": "https://daydream.co"
+  },
+  "homepage": "https://daydream.co",
+  "license": "MIT",
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://daydream.co/privacy"
+}
