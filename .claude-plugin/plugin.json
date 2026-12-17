@@ -1,6 +1,6 @@
 {
   "name": "daydream",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Official Daydream Compliance plugin for SOC 2 monitors, vendor qualification, security questionnaires, PBC evidence, and policy reviews.",
   "author": {
     "name": "Daydream",
@@ -10,6 +10,5 @@
   "privacyPolicyUrl": "https://daydream.co/privacy",
   "license": "MIT",
   "icon": ".claude-plugin/icon.png",
-  "mcpServers": "./.mcp.json",
   "skills": "./skills"
 }
